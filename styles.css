@@ -1,0 +1,367 @@
+/* 2026 Rajwadi / Malwa Heritage Paper-Cut Theme */
+:root {
+  --royal-maroon: #6B1A1A;
+  --deep-maroon: #4D1111;
+  --charcoal-dark: #1E1A17;
+  --cream-paper: #F6EFE2;
+  --kraft-sand: #EDE1CC;
+  --heritage-gold: #C89B3C;
+  --bright-gold: #D9B64E;
+  --ink: #1E1A17;
+  --muted: #5A4D43;
+  --paper-border: #D9CBB3;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--cream-paper);
+  color: var(--ink);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  font-variant-numeric: slashed-zero;
+  font-feature-settings: "zero" 1;
+  position: relative;
+}
+
+/* Subtle Cotton / Kraft Paper-Grain Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.slashed-zero,
+code,
+a[href^="tel:"],
+#hotelAddress {
+  font-variant-numeric: slashed-zero tabular-nums;
+  font-feature-settings: "zero" 1, "tnum" 1;
+}
+
+/* Typography */
+.font-hindi-primary {
+  font-family: "Yatra One", serif;
+}
+
+.font-hindi-accent {
+  font-family: "Rozha One", serif;
+}
+
+.hero-h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.4rem, 5.5vw, 4.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.section-h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.editorial-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--royal-maroon);
+}
+
+.editorial-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background-color: var(--heritage-gold);
+  display: inline-block;
+}
+
+.editorial-eyebrow-light {
+  color: var(--bright-gold);
+}
+
+.editorial-eyebrow-light::before {
+  background-color: var(--bright-gold);
+}
+
+/* Deep Maroon Glass Navbar */
+.rajwadi-nav {
+  background: rgba(77, 17, 17, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(200, 155, 60, 0.35);
+}
+
+/* Smooth Left-to-Right Royal Maroon Hero Gradient */
+.hero-maroon-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(77, 17, 17, 0.96) 0%,
+    rgba(107, 26, 26, 0.88) 30%,
+    rgba(107, 26, 26, 0.56) 58%,
+    rgba(30, 26, 23, 0.24) 82%,
+    rgba(30, 26, 23, 0.10) 100%
+  );
+}
+
+@media (max-width: 767px) {
+  .hero-maroon-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(77, 17, 17, 0.92) 0%,
+      rgba(107, 26, 26, 0.84) 55%,
+      rgba(77, 17, 17, 0.72) 100%
+    );
+  }
+}
+
+/* Tactile Paper-Cut Stickers */
+.paper-sticker {
+  filter: drop-shadow(0 6px 10px rgba(30, 26, 23, 0.18));
+  will-change: transform;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+.paper-sticker:hover {
+  transform: translate3d(0, -6px, 0) rotate(0deg) !important;
+  filter: drop-shadow(0 12px 18px rgba(30, 26, 23, 0.26));
+}
+
+/* White Polaroid Paper Frame for Room Photos */
+.paper-frame {
+  background: #FFFFFF;
+  border: 6px solid #FFFFFF;
+  box-shadow:
+    0 2px 6px rgba(30, 26, 23, 0.08),
+    0 12px 26px rgba(30, 26, 23, 0.10);
+  border-radius: 14px;
+}
+
+/* Kraft & Cream Layered Paper Cards */
+.paper-card {
+  background: #FFFFFF;
+  border: 1px solid var(--paper-border);
+  box-shadow:
+    0 2px 4px rgba(30, 26, 23, 0.05),
+    0 8px 18px rgba(30, 26, 23, 0.07);
+}
+
+.paper-note {
+  background: #FFFFFF;
+  border: 1px solid var(--paper-border);
+  box-shadow:
+    3px 3px 0 var(--kraft-sand),
+    0 8px 18px rgba(30, 26, 23, 0.06);
+}
+
+/* Torn-Paper SVG Divider */
+.torn-divider {
+  display: block;
+  width: 100%;
+  height: 28px;
+  line-height: 0;
+}
+
+/* Gentle Live Pulse Dot */
+.pulse-dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: var(--bright-gold);
+  display: inline-block;
+}
+
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  border: 1.5px solid var(--bright-gold);
+  will-change: transform, opacity;
+  animation: dotPing 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes dotPing {
+  0% {
+    transform: scale3d(0.8, 0.8, 1);
+    opacity: 0.9;
+  }
+  80%, 100% {
+    transform: scale3d(1.9, 1.9, 1);
+    opacity: 0;
+  }
+}
+
+/* Lightweight 60fps Marquee Ticker */
+.marquee-wrap {
+  overflow: hidden;
+  background: var(--kraft-sand);
+  border-bottom: 1px solid var(--paper-border);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: tickerScroll 34s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* 60fps GPU-Composited Micro-Interactions */
+.btn-lift {
+  will-change: transform;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-lift:hover {
+  transform: translate3d(0, -2px, 0);
+}
+
+.btn-lift:active {
+  transform: translate3d(0, 0, 0);
+}
+
+.img-zoom {
+  will-change: transform;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .img-zoom {
+  transform: scale3d(1.04, 1.04, 1);
+}
+
+/* Clean AdSense Containers (Zero CLS) */
+.ad-slot {
+  background: var(--kraft-sand);
+  border: 1px solid var(--paper-border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem 1rem;
+}
+
+.ad-leaderboard {
+  min-height: 96px;
+}
+
+.ad-infeed {
+  min-height: 110px;
+}
+
+.ad-sidebar {
+  min-height: 250px;
+}
+
+.ad-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6B5D52;
+}
+
+/* Always visible by default */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* 1. 2px Heritage Gold Scroll Progress Hairline */
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--heritage-gold), var(--bright-gold));
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+  pointer-events: none;
+}
+
+/* 2. Safe Staggered Card Glide (transform-only, opacity always 1) */
+.glide-card {
+  will-change: transform;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+
+.glide-card.glide-pending {
+  transform: translate3d(0, 14px, 0);
+}
+
+.glide-card.glide-in {
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glide-card.glide-pending {
+    transform: none;
+  }
+}
+
+/* 60fps GPU-Composited Floating Pulse */
+.floating-pulse {
+  position: relative;
+}
+
+.floating-pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: rgba(200, 155, 60, 0.45);
+  z-index: -1;
+  will-change: transform, opacity;
+  animation: gpuPulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes gpuPulse {
+  0% {
+    transform: scale3d(1, 1, 1);
+    opacity: 0.75;
+  }
+  70%, 100% {
+    transform: scale3d(1.2, 1.35, 1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-pulse::after,
+  .pulse-dot::after,
+  .marquee-track {
+    animation: none;
+  }
+}
